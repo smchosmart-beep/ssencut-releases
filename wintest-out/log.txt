@@ -1,0 +1,49 @@
+[00:35:49] Windows: Microsoft Windows Server 2025 Datacenter 10.0.26100.0  매니페스트: https://github.com/smchosmart-beep/ssencut-releases/releases/latest/download/ssencut-update.json
+[00:35:50] 버전 1.2.3  small 11245141B  full 417917959B
+[00:35:54] PASS 전체 설치본 받기·SHA-256 D:\a\_temp\ssencut-dl\SsenCut-1.1.0.exe
+[00:35:54] PASS 작은 업데이트 받기·SHA-256 D:\a\_temp\ssencut-dl\SsenCut-1.2.3-small.exe
+[00:35:58] Defender: AMService=True 실시간=False 서명=1.463.558.0 (12/01/2026 10:27:48)
+[00:35:58] 클라우드 보호(MAPS)=0 샘플 제출=2
+[00:36:09] Defender 서명 업데이트 후: 1.463.558.0
+[00:36:10] PASS Defender 검사: 전체 설치본 exit=0 Scanning D:\a\_temp\ssencut-dl\SsenCut-1.1.0.exe found no threats.
+[00:36:10] PASS Defender 검사: 작은 업데이트 exit=0 Scanning D:\a\_temp\ssencut-dl\SsenCut-1.2.3-small.exe found no threats.
+[00:36:39] PASS 전체 설치 종료 코드 0 exit=0
+[00:36:39] PASS 설치 파일 없음: 
+[00:36:39] PASS 실행기는 작은 exe(앱을 품지 않음) 90112 B
+[00:36:39] PASS 앱 목록 등록 쎈Cut 1.1.0 Ssen Tools 547604KB
+[00:36:39] PASS 바로 가기(바탕화면·시작 메뉴) 
+[00:36:39] PASS 바로 가기 대상 C:\Users\runneradmin\AppData\Local\SsenCut\SsenCut.exe / 작업 폴더 C:\Users\runneradmin\AppData\Local\SsenCut
+[00:36:39] 설치 폴더 76개 파일, 535MB
+[00:36:39] PASS 파일 속성 저작권: SsenCut-1.1.0.exe Copyright 2026 상명초 김승현, 등촌중 김형훈
+[00:36:39] PASS 파일 속성 저작권: SsenCut-1.2.3-small.exe Copyright 2026 상명초 김승현, 등촌중 김형훈
+[00:36:39] PASS 파일 속성 저작권: SsenCut.exe Copyright 2026 상명초 김승현, 등촌중 김형훈
+[00:36:39] PASS 설치 폴더 LICENSE.txt(이용약관) 2492자
+[00:36:42] PASS 실행: 실행기 + Edge 편집 창 창 제목: 쎈Cut 1.1.0
+[00:36:42] PASS 창 제목에 버전 쎈Cut 1.1.0
+[00:36:42] PASS edge-path.txt C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe
+[00:36:49] 화면 캡처 1-editor.png
+[00:37:04] 화면 캡처 2-after-update-check.png
+[00:37:04] update-settings.json: {"auto":true,"skipped":"","lastCheck":1796171815276}
+[00:37:06] PASS 작은 업데이트가 쎈Cut이 닫히길 기다림 
+[00:37:07] PASS 작은 업데이트 끝남·종료 코드 0 exit=0
+[00:37:08] PASS 업데이트 뒤 쎈Cut 다시 열림 쎈Cut 1.2.3
+[00:37:08] PASS 업데이트 뒤 창 제목이 최신 버전 1.2.3
+[00:37:08] PASS 임시 파일 정리 
+[00:37:08] PASS 업데이트 뒤 앱 파일 
+[00:37:11] 화면 캡처 3-after-small-update.png
+[00:37:35] PASS 효과 투명 그리기: 부드러운 빛 번짐 투명 0.364 · 그림 0.6362 · 건너뛰기 평균 14ms 
+[00:37:35] PASS 효과 투명 그리기: 은은한 보케 투명 0.93 · 그림 0.0705 · 건너뛰기 평균 14ms 
+[00:37:35] PASS 효과 투명 그리기: 종이 꽃가루 투명 0.988 · 그림 0.0123 · 건너뛰기 평균 19ms 
+[00:37:35] PASS 효과 투명 그리기: 작은 반짝임 투명 0.971 · 그림 0.0295 · 건너뛰기 평균 17ms 
+[00:37:35] PASS 효과 투명 그리기: 필름 질감 투명 0 · 그림 0.96 · 건너뛰기 평균 0ms 
+[00:37:35] PASS 효과 투명 그리기: 잔잔한 눈 투명 0.989 · 그림 0.011 · 건너뛰기 평균 19ms 
+[00:37:35] PASS 효과 넣은 MP4 내보내기(Edge H.264) 효과 있음 3543ms 1856863B / 효과 없음 3036ms · 완성되었습니다. 아래 다운로드 버튼을 눌러 저장하세요. 1개 파일 준비 완료
+[00:37:35] PASS 효과 확인 중 화면 오류 없음 
+[00:37:35] PASS 에이투지체 화면 글꼴(Edge) A2Z: loaded,loaded
+[00:37:35] PASS 작업물 글꼴 에이투지체 font16·17(Edge) font16 loaded / font17 loaded / 내장 18종
+[00:37:35] 세 줄 색: 머리줄 rgb(220, 235, 225) / 도구 줄 rgb(238, 243, 248) / 아래 줄 rgb(30, 57, 50) / theme-color #F3F3F3
+[00:37:35] PASS Defender 검사: 설치 폴더 exit=0 Scanning C:\Users\runneradmin\AppData\Local\SsenCut found no threats.
+[00:37:36] PASS 제거: 앱·엔진·실행기 지움 남은 것: 
+[00:37:36] PASS 제거: 앱 목록·바로 가기 
+[00:37:36] PASS Defender 감지 기록 없음 0건(전체)
+[00:37:36] 결과: 실패 0건 / 37개
