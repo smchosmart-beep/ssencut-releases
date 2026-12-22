@@ -1,0 +1,294 @@
+{
+ "effects": [
+  {
+   "id": "warm-light",
+   "name": "부드러운 빛 번짐",
+   "clear": 0.364,
+   "drawn": 0.6362,
+   "seekMs": 22,
+   "width": 1920,
+   "height": 1080,
+   "ok": true,
+   "frameOk": true,
+   "ms": 377
+  },
+  {
+   "id": "soft-bokeh",
+   "name": "은은한 보케",
+   "clear": 0.93,
+   "drawn": 0.0705,
+   "seekMs": 22,
+   "width": 1920,
+   "height": 1080,
+   "ok": true,
+   "frameOk": true,
+   "ms": 259
+  },
+  {
+   "id": "paper-confetti",
+   "name": "종이 꽃가루",
+   "clear": 0.988,
+   "drawn": 0.0123,
+   "seekMs": 27,
+   "width": 1920,
+   "height": 1080,
+   "ok": true,
+   "frameOk": true,
+   "ms": 334
+  },
+  {
+   "id": "fine-sparkles",
+   "name": "작은 반짝임",
+   "clear": 0.971,
+   "drawn": 0.0295,
+   "seekMs": 26,
+   "width": 1920,
+   "height": 1080,
+   "ok": true,
+   "frameOk": true,
+   "ms": 310
+  },
+  {
+   "id": "film-grain",
+   "name": "필름 질감",
+   "code": true,
+   "drawn": 0.96,
+   "clear": 0,
+   "seekMs": 0,
+   "ok": true,
+   "ms": 4
+  },
+  {
+   "id": "gentle-snow",
+   "name": "잔잔한 눈",
+   "clear": 0.989,
+   "drawn": 0.011,
+   "seekMs": 23,
+   "width": 1920,
+   "height": 1080,
+   "ok": true,
+   "frameOk": true,
+   "ms": 262
+  }
+ ],
+ "export": {
+  "withFx": {
+   "status": "완성되었습니다. 아래 다운로드 버튼을 눌러 저장하세요.",
+   "toast": "1개 파일 준비 완료",
+   "ms": 8030,
+   "bytes": 2206961
+  },
+  "noFx": {
+   "status": "완성되었습니다. 아래 다운로드 버튼을 눌러 저장하세요.",
+   "toast": "1개 파일 준비 완료",
+   "ms": 7219,
+   "bytes": 403445
+  },
+  "ok": true
+ },
+ "errors": [],
+ "version": "쎈Cut 1.3.0",
+ "design": {
+  "a2z": [
+   "loaded",
+   "loaded"
+  ],
+  "font16": [
+   "loaded"
+  ],
+  "font17": [
+   "loaded"
+  ],
+  "fonts": 18,
+  "head": "rgb(220, 235, 225)",
+  "tools": "rgb(238, 243, 248)",
+  "foot": "rgb(30, 57, 50)",
+  "theme": "#F3F3F3"
+ },
+ "styles": {
+  "count": 10,
+  "picker": 10,
+  "list": [
+   {
+    "style": "basic",
+    "size": "1920x1080",
+    "frames": 16,
+    "blank": 0,
+    "error": "",
+    "ms": 38.9,
+    "scenes": 6
+   },
+   {
+    "style": "basic",
+    "size": "1080x1920",
+    "frames": 16,
+    "blank": 0,
+    "error": "",
+    "ms": 34.6,
+    "scenes": 6
+   },
+   {
+    "style": "cinema",
+    "size": "1920x1080",
+    "frames": 16,
+    "blank": 0,
+    "error": "",
+    "ms": 79.7,
+    "scenes": 6
+   },
+   {
+    "style": "cinema",
+    "size": "1080x1920",
+    "frames": 16,
+    "blank": 0,
+    "error": "",
+    "ms": 77.1,
+    "scenes": 6
+   },
+   {
+    "style": "album",
+    "size": "1920x1080",
+    "frames": 12,
+    "blank": 0,
+    "error": "",
+    "ms": 215.7,
+    "scenes": 3
+   },
+   {
+    "style": "album",
+    "size": "1080x1920",
+    "frames": 12,
+    "blank": 0,
+    "error": "",
+    "ms": 219.2,
+    "scenes": 3
+   },
+   {
+    "style": "cards",
+    "size": "1920x1080",
+    "frames": 4,
+    "blank": 0,
+    "error": "",
+    "ms": 158.7,
+    "scenes": 1
+   },
+   {
+    "style": "cards",
+    "size": "1080x1920",
+    "frames": 4,
+    "blank": 0,
+    "error": "",
+    "ms": 142.7,
+    "scenes": 1
+   },
+   {
+    "style": "motion",
+    "size": "1920x1080",
+    "frames": 12,
+    "blank": 0,
+    "error": "",
+    "ms": 12,
+    "scenes": 3
+   },
+   {
+    "style": "motion",
+    "size": "1080x1920",
+    "frames": 12,
+    "blank": 0,
+    "error": "",
+    "ms": 10.7,
+    "scenes": 3
+   },
+   {
+    "style": "gallery",
+    "size": "1920x1080",
+    "frames": 16,
+    "blank": 0,
+    "error": "",
+    "ms": 60.8,
+    "scenes": 6
+   },
+   {
+    "style": "gallery",
+    "size": "1080x1920",
+    "frames": 16,
+    "blank": 0,
+    "error": "",
+    "ms": 58.9,
+    "scenes": 6
+   },
+   {
+    "style": "film",
+    "size": "1920x1080",
+    "frames": 16,
+    "blank": 0,
+    "error": "",
+    "ms": 71.9,
+    "scenes": 6
+   },
+   {
+    "style": "film",
+    "size": "1080x1920",
+    "frames": 16,
+    "blank": 0,
+    "error": "",
+    "ms": 69.3,
+    "scenes": 6
+   },
+   {
+    "style": "magazine",
+    "size": "1920x1080",
+    "frames": 16,
+    "blank": 0,
+    "error": "",
+    "ms": 11.2,
+    "scenes": 4
+   },
+   {
+    "style": "magazine",
+    "size": "1080x1920",
+    "frames": 16,
+    "blank": 0,
+    "error": "",
+    "ms": 10.1,
+    "scenes": 4
+   },
+   {
+    "style": "float",
+    "size": "1920x1080",
+    "frames": 16,
+    "blank": 0,
+    "error": "",
+    "ms": 115.5,
+    "scenes": 6
+   },
+   {
+    "style": "float",
+    "size": "1080x1920",
+    "frames": 16,
+    "blank": 0,
+    "error": "",
+    "ms": 108.4,
+    "scenes": 6
+   },
+   {
+    "style": "dreamy",
+    "size": "1920x1080",
+    "frames": 16,
+    "blank": 0,
+    "error": "",
+    "ms": 54.9,
+    "scenes": 6
+   },
+   {
+    "style": "dreamy",
+    "size": "1080x1920",
+    "frames": 16,
+    "blank": 0,
+    "error": "",
+    "ms": 55.4,
+    "scenes": 6
+   }
+  ]
+ }
+}
